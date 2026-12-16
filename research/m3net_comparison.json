@@ -1,0 +1,110 @@
+{
+  "sha256": {
+    "meld_multimodal_features.pkl": "7ad660ebd929861b0cbaada5b406223f58787fb1b0dc152aab3746164a355af2",
+    "MELD_features_raw1.pkl": "d043b3ec1813c8917e2067af01e933ff0892d33d19d93595098aaf88c4b200b0",
+    "meld_features_roberta.pkl": "58b2bdadc2eaec6abb40ac0cb3ffa3f31e929d636ece8197aecf1ca373a92951"
+  },
+  "comparison": {
+    "ids": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0
+    },
+    "speakers": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0
+    },
+    "labels": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0
+    },
+    "audio": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "visual": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "sentences": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0
+    },
+    "roberta_1": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "roberta_2": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "roberta_3": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "roberta_4": {
+      "local_keys": 1432,
+      "upstream_keys": 1432,
+      "common_keys": 1432,
+      "matching_dialogues": 1432,
+      "different_dialogues": 0,
+      "local_only": 0,
+      "upstream_only": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "split_sets": {
+      "train_equal": true,
+      "test_equal": true
+    }
+  },
+  "note": "Matching precomputed arrays does not reproduce or validate raw-media extraction."
+}

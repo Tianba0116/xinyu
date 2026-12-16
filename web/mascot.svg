@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="216" viewBox="0 0 320 216">
+<style>
+@media(prefers-reduced-motion:no-preference){
+ .eyes{transform-origin:159px 100px;animation:blink 5.4s infinite}
+ @keyframes blink{0%,41%,45%,93%,97%,100%{transform:scaleY(1)}43%,95%{transform:scaleY(.09)}}
+ .tune{transform-origin:267px 75px;animation:tune 3s ease-in-out infinite}
+ @keyframes tune{50%{transform:translate(2px,-6px) rotate(6deg)}}
+}
+</style><defs>
+ <linearGradient id="band" x2=".2" y2="1"><stop stop-color="#c2adff"/><stop offset=".55" stop-color="#9873f2"/><stop offset="1" stop-color="#7546c2"/></linearGradient>
+ <linearGradient id="pad" x2=".9" y2=".65"><stop stop-color="#fbf5ff"/><stop offset=".32" stop-color="#d7c4ff"/><stop offset=".74" stop-color="#a785f7"/><stop offset="1" stop-color="#9870f1"/></linearGradient>
+ <radialGradient id="body" cx=".42" cy=".23" r=".8"><stop stop-color="#fff"/><stop offset=".5" stop-color="#fffcff"/><stop offset=".78" stop-color="#f7efff"/><stop offset=".93" stop-color="#e0d2ff"/><stop offset="1" stop-color="#c8b3fa"/></radialGradient>
+ <radialGradient id="arm" cx=".36" cy=".26" r=".8"><stop stop-color="white"/><stop offset=".7" stop-color="#faf3ff"/><stop offset="1" stop-color="#e1d1ff"/></radialGradient>
+ <radialGradient id="blush"><stop stop-color="#ffa1a6"/><stop offset=".65" stop-color="#ffb6c3"/><stop offset="1" stop-color="#ffc2db" stop-opacity="0"/></radialGradient>
+ <linearGradient id="star" x2=".3" y2="1"><stop stop-color="#ffe9a1"/><stop offset="1" stop-color="#ffb65a"/></linearGradient>
+ <filter id="soft" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4"/></filter>
+ <path id="twinkle" d="M0 -13Q2 -2 11 0Q2 2 0 13Q-2 2 -11 0Q-2 -2 0 -13"/>
+ <g id="ear">
+  <rect x="-15" y="-26" width="28" height="52" rx="14" fill="#7853c7"/>
+  <rect x="-6" y="-24" width="24" height="48" rx="12" fill="url(#pad)"/>
+  <ellipse cx="11" cy="0" rx="9" ry="18" fill="#d5c1ff"/><ellipse cx="12" cy="1" rx="7" ry="15" fill="url(#pad)"/>
+ </g>
+</defs>
+<ellipse cx="160" cy="200" rx="53" ry="6" fill="#9875ed" opacity=".18" filter="url(#soft)"/>
+<g fill="url(#star)"><use href="#twinkle" transform="translate(53 72) scale(1.26)"/><use href="#twinkle" transform="translate(276 117) scale(.83)"/></g>
+<g fill="#b79cfb"><use href="#twinkle" transform="translate(64 145) scale(.66)"/><circle cx="38" cy="102" r="3.6"/><circle cx="253" cy="49" r="3.3"/></g>
+<g class="tune"><g fill="none" stroke="#a08aeb" stroke-width="4.5" stroke-linecap="round" transform="rotate(12 268 77)"><path d="M263 81V61l17 -6v20"/><path d="M263 66l17 -6"/></g>
+<g fill="#a08aeb"><ellipse cx="258" cy="79" rx="6.8" ry="5"/><ellipse cx="276" cy="76" rx="6.8" ry="5"/></g>
+</g><g transform="rotate(-5 160 108)">
+<path d="M89 113C76 -7 244 -13 231 113" fill="none" stroke="#835bd2" stroke-width="14"/>
+<path d="M89 108C77 -12 243 -17 231 108" fill="none" stroke="url(#band)" stroke-width="11"/>
+<path d="M99 55C124 7 193 6 220 52" stroke="#e5dbff" stroke-width="2.5" stroke-linecap="round" opacity=".78" fill="none"/>
+<path d="M92 93C97 51 126 35 159 35C198 35 226 58 230 103Q232 140 243 152C253 169 231 176 212 166C193 158 193 184 168 175C151 168 151 186 125 177Q112 172 103 174C60 187 85 153 89 131Z" fill="url(#body)" stroke="#ede6ff"/>
+<path d="M103 77Q114 49 145 45" stroke="white" stroke-width="5" stroke-linecap="round" fill="none"/>
+<use href="#ear" transform="translate(91 104) rotate(8) scale(-1 1)"/>
+<use href="#ear" transform="translate(227 104) rotate(-9)"/>
+<path d="M232 103l6 -7 8 6 -6 8z" fill="#fff6db"/>
+<g fill="url(#blush)"><ellipse cx="122" cy="118" rx="17" ry="10"/><ellipse cx="195" cy="118" rx="17" ry="10"/></g>
+<g class="eyes"><g fill="#413154"><ellipse cx="133" cy="100" rx="6" ry="8.3"/><ellipse cx="185" cy="100" rx="6" ry="8.3"/></g>
+<g fill="white"><circle cx="131" cy="97" r="2"/><circle cx="183" cy="97" r="2"/></g>
+</g><path d="M151 109Q158 121 167 109" fill="none" stroke="#473155" stroke-linecap="round" stroke-width="4"/>
+<g fill="#9672ce" opacity=".25" filter="url(#soft)"><ellipse cx="118" cy="154" rx="15" ry="9"/><ellipse cx="203" cy="152" rx="16" ry="10"/></g>
+<g fill="url(#arm)"><ellipse cx="118" cy="147" rx="10.5" ry="18" transform="rotate(-52 118 147)"/><ellipse cx="203" cy="146" rx="10.5" ry="18" transform="rotate(52 203 146)"/></g>
+</g></svg>

@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "sample": "dia0_utt0",
+      "comparisons": {
+        "first_300": {
+          "mean_absolute_error": 51.12802753554201,
+          "cosine_similarity": 0.03592601805153965
+        },
+        "tanh_first_300": {
+          "mean_absolute_error": 0.8289888787991075,
+          "cosine_similarity": 0.09073527830763921
+        }
+      }
+    },
+    {
+      "sample": "dia0_utt3",
+      "comparisons": {
+        "first_300": {
+          "mean_absolute_error": 27.307504215418984,
+          "cosine_similarity": 0.042772114860011916
+        },
+        "tanh_first_300": {
+          "mean_absolute_error": 0.8419703143848746,
+          "cosine_similarity": 0.07212786257259561
+        }
+      }
+    },
+    {
+      "sample": "dia159_utt1",
+      "comparisons": {
+        "first_300": {
+          "mean_absolute_error": 23.755839355204177,
+          "cosine_similarity": 0.0333703990037473
+        },
+        "tanh_first_300": {
+          "mean_absolute_error": 0.8719031250516948,
+          "cosine_similarity": 0.030280036496101267
+        }
+      }
+    },
+    {
+      "sample": "dia682_utt6",
+      "comparisons": {
+        "first_300": {
+          "mean_absolute_error": 31.273175217871078,
+          "cosine_similarity": 0.008901075244217477
+        },
+        "tanh_first_300": {
+          "mean_absolute_error": 0.9062753433375778,
+          "cosine_similarity": -0.023294308668486738
+        }
+      }
+    },
+    {
+      "sample": "dia722_utt5",
+      "comparisons": {
+        "first_300": {
+          "mean_absolute_error": 30.75801825553465,
+          "cosine_similarity": 0.09782334407986386
+        },
+        "tanh_first_300": {
+          "mean_absolute_error": 0.8445643968219964,
+          "cosine_similarity": 0.06597891309217963
+        }
+      }
+    }
+  ],
+  "note": "These are candidate checks, not the original extraction procedure."
+}

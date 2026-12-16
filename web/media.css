@@ -1,0 +1,99 @@
+#mediaOptions{
+  width:min(410px,calc(100vw - 32px));height:max-content;max-height:90dvh;margin:auto;
+  padding:22px 20px 18px;background:#fefdff;border-radius:24px;box-shadow:0 12px 64px #4937772b
+}
+#mediaOptions::backdrop{background:#30254836;backdrop-filter:blur(3px)}
+#mediaOptions[open]{animation:arrive .25s ease-out}
+#mediaOptions .drawer-heading{margin:0 8px 6px;padding:0 0 10px;border:none}
+#mediaOptions h2{font-size:18px}
+#mediaOptions [data-add]{
+  width:100%;justify-content:flex-start;gap:14px;padding:14px 10px;
+  text-align:left;border-radius:15px;color:#393350;font-weight:600
+}
+#mediaOptions [data-add]:hover{background:#f3f1fc}
+#mediaOptions [data-add]:focus-visible{outline:3px solid #ac9aea;outline-offset:-2px}
+#mediaOptions [data-add] svg{padding:10px;width:41px;height:41px;border-radius:14px;color:#7b57ce;background:#ede8ff}
+#mediaOptions [data-add=audio] svg{background:#e1f2ff;color:#497ebe}
+#mediaOptions [data-add=features] svg{background:#dcf4ef;color:#297263}
+#mediaOptions [data-add=all] svg{background:#ffede3;color:#b76840}
+#mediaOptions small{font-weight:400;margin-top:2px}
+#composer .media-button{border-radius:12px;padding:9px 11px;font-size:14px;gap:7px;color:#645b78}
+#composer .media-button svg{width:19px;height:19px;color:#8673af}
+#composer .media-button:hover{background:#f5f2ff;color:#6746bd}
+#composer .actions{gap:5px}
+#composer #attachment{display:block;max-height:36dvh;overflow:auto;overscroll-behavior:contain;padding:0 2px 12px;scrollbar-width:thin}
+.media-row{display:flex;align-items:center;gap:14px;padding:6px 0}
+.media-row + .media-row{border-top:1px solid #f1eefb}
+.media-row .bare{flex:none}
+.media-row b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.media-row img,#attachment .media-row video{width:clamp(110px,27%,174px);height:88px;background:#f1edfa;border-radius:11px;object-fit:contain}
+#attachment .media-row video{background:#211f32}
+.media-row audio{display:block;width:min(44%,290px);height:42px}
+.media-row .meta{min-width:0}
+#attachment .media-row .meta{align-self:center;gap:2px}
+.feature-file{display:flex;gap:10px;color:#356f6b;align-items:center;border-radius:14px;padding:12px 16px;background:#e6f6f3;overflow-wrap:anywhere}
+.media-row .feature-file span{display:none}
+.sample-download{
+  width:100%;justify-content:center;border-radius:13px;padding:11px 12px;
+  background:#f4f1fd;color:#6852b1;font-size:14px
+}
+.sample-download:hover{background:#ebe5ff}
+.meld-video-viewer{display:grid;gap:10px;margin:16px 0 20px}
+.meld-video-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#3e3454}
+.meld-video-label{font-size:12px;padding:5px 9px;border-radius:20px;color:#6750a7;background:#f0ebfd}
+.meld-video-player{display:block;width:100%;max-height:290px;background:#191522;border-radius:14px;object-fit:contain}
+.meld-video-caption{margin:0;color:#615774;font-size:14px;line-height:1.6}
+.meld-video-inference{display:grid;gap:6px;padding:12px 14px;background:#faf8ff;border:1px solid #eee8f9;border-radius:14px}
+.meld-video-run{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;padding:12px;border-radius:12px;background:#7458c7;color:white;font-size:14px;font-weight:600}
+.meld-video-run svg{width:17px;height:17px}
+.meld-video-run:hover:not(:disabled){background:#6449b5}
+.meld-video-run:disabled{opacity:.55;cursor:not-allowed}
+.meld-video-run:focus-visible{outline:3px solid #ac9aea;outline-offset:3px}
+.meld-video-result .summary{margin:10px 0}
+.meld-video-result .tip{margin:8px 0;line-height:1.6}
+.meld-video-list{display:grid;gap:8px}
+.meld-video-choice{display:flex;justify-content:space-between;align-items:center;width:100%;padding:11px 13px;border:1px solid #eee8f9;border-radius:12px;background:#fbf9ff;color:#514765;text-align:left}
+.meld-video-choice small{color:#806da5}
+.meld-video-choice:hover,.meld-video-choice[aria-pressed="true"]{border-color:#bfaeed;background:#f2edff;color:#654bb0}
+.meld-video-choice:focus-visible{outline:2px solid #8066c9;outline-offset:2px}
+.inference-mode{display:flex;align-items:center;gap:12px;padding:10px 2px;color:#69617c;font-size:13px}
+.inference-mode select{margin:0;min-width:145px}
+.inference-mode-box .modality-help{line-height:1.6;color:#827895;margin:0 0 8px 2px}
+#deviceButton{border-radius:20px;padding:7px 10px;color:#685b82;font-size:13px;gap:6px}
+#deviceButton:hover{background:#ffffffb5}
+#deviceButton svg{width:16px;height:16px;color:#8066c9}
+#deviceBadge{font-size:11px;font-weight:600;padding:2px 7px;border-radius:10px;background:#eae4ff;color:#6f51c8}
+@media(max-width:780px){#deviceButton{padding:7px 5px;gap:3px}#deviceButton>span{display:none}#deviceBadge{padding:2px 5px}#insights{padding:6px 9px}}
+.media-tip{padding:6px 0 0 2px;line-height:1.7;color:#70678a}
+.capability-notice{display:flex;align-items:flex-start;justify-content:center;gap:6px;margin:9px 8px 0;color:#655b79;font-size:12px;line-height:1.5}
+.capability-notice button{flex:none;padding:0;color:#6a4eb9;font-size:12px;text-decoration:underline;text-underline-offset:2px}
+.capability-notice button:focus-visible{outline:2px solid #8066c9;outline-offset:3px;border-radius:3px}
+.media-message{display:flex;flex-direction:column;align-items:end;gap:8px;width:100%}
+.media-message img{max-width:min(80%,330px);max-height:240px;object-fit:contain;border-radius:16px}
+.media-message audio{max-width:100%;height:46px}
+.media-message .feature-file{max-width:95%}
+#drop{pointer-events:none}
+@media(max-width:920px){
+ #composer .media-button{padding:9px}
+ #composer .media-button span{display:none}
+ #composer .actions{gap:4px}
+}
+@media(max-width:540px){
+ #composer .actions{gap:1px}
+ #composer #mood{padding:8px}
+ #composer #mood:not(.chosen) span{display:none}
+ #composer #mood.chosen svg{display:none}
+ #composer #upload{font-size:13px;padding-inline:9px}
+ #composer .media-button{padding:8px}
+ .media-row{gap:10px;flex-wrap:wrap}
+ .media-row audio{width:100%;order:3}
+ .media-row .meta{flex:1}
+ #attachment .media-row video,.media-row img{width:35%;height:71px}
+ .media-message img{max-height:175px}
+}
+@media(max-width:350px){
+ #composer .media-button{padding-inline:5px}
+ #composer #send{width:35px;height:35px}
+ #composer #upload{padding-inline:6px}
+ #composer #mood{padding-inline:5px}
+}

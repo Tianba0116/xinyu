@@ -1,0 +1,71 @@
+#device-panel {
+  box-sizing: border-box;
+  width: min(460px, calc(100vw - 28px));
+  max-width: none;
+  max-height: calc(100dvh - 28px);
+  margin: auto;
+  padding: 25px 27px 24px;
+  color: #49445e;
+  background: linear-gradient(145deg, #fcfbff, #fff 60%, #fcfaff);
+  border: 1px solid #fff;
+  border-radius: 26px;
+  box-shadow: 0 22px 80px #30245b35;
+}
+#device-panel::backdrop { background: #30254a42; backdrop-filter: blur(5px); }
+#device-panel .device-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+#device-panel h2 { color: #302b4a; font-size: 21px; letter-spacing: .03em; margin: 0; }
+#device-panel .device-eyebrow { font-size: 12px; color: #8a72c7; margin: 0 0 1px; }
+#device-panel .device-close { width: 34px; height: 34px; border-radius: 12px; color: #78718a; flex: none; }
+#device-panel .device-close:hover { background: #f1edff; }
+#device-panel .device-close svg { width: 18px; height: 18px; }
+#device-panel #device-intro { margin: 9px 0 20px; color: #77718a; font-size: 13px; line-height: 1.7; }
+#device-panel .device-current-card {
+  display: flex; align-items: center; gap: 13px; padding: 16px;
+  border-radius: 18px; background: linear-gradient(112deg, #efebff, #f9effa 82%, #fff3ed);
+}
+#device-panel .device-current-icon {
+  width: 43px; height: 43px; display: grid; place-items: center; flex: none;
+  border-radius: 14px; color: #7858d0; background: #ffffffcf;
+}
+#device-panel .device-current-icon svg { width: 21px; height: 21px; }
+#device-panel .device-current-card small { display: block; color: #817991; font-size: 12px; }
+#device-panel .device-current-card strong { display: block; font-size: 19px; color: #6045b5; line-height: 1.3; }
+#device-panel .device-name { display: block; color: #736d82; font-size: 12px; overflow-wrap: anywhere; }
+#device-panel .device-preference { margin-left: auto; align-self: flex-start; white-space: nowrap; text-align: right; }
+#device-panel .device-preference span { color: #62597c; font-size: 13px; }
+#device-panel .device-choices { padding: 0; border: 0; margin: 22px 0 0; }
+#device-panel legend { font-size: 14px; font-weight: 600; color: #38314c; margin-bottom: 8px; }
+#device-panel .device-option {
+  display: flex; align-items: center; gap: 11px; min-height: 58px; padding: 10px 11px;
+  border: 1px solid transparent; border-radius: 13px; cursor: pointer;
+}
+#device-panel .device-option:hover { background: #f8f6ff; }
+#device-panel .device-option:has(input:checked) { background: #f5f2ff; border-color: #e2d9ff; }
+#device-panel .device-option.unavailable { opacity: .67; cursor: not-allowed; }
+#device-panel input[type=radio] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+#device-panel .device-radio { flex: none; width: 17px; height: 17px; border: 1.5px solid #c5bbdc; border-radius: 50%; background: white; }
+#device-panel input:checked + .device-radio { border: 5px solid #8263e8; }
+#device-panel input:focus-visible + .device-radio { outline: 3px solid #ac9aea; outline-offset: 3px; }
+#device-panel .device-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+#device-panel .device-copy strong { font-size: 14px; color: #433c57; }
+#device-panel .device-copy small { font-size: 12px; color: #827b92; line-height: 1.55; overflow-wrap: anywhere; }
+#device-panel .device-availability { white-space: nowrap; padding: 2px 8px; font-size: 12px; color: #8b7e9c; background: #f1eef5; border-radius: 12px; }
+#device-panel .device-availability.available { background: #e4f5f1; color: #388171; }
+#device-panel .device-footnote { display: flex; justify-content: space-between; align-items: center; color: #9990aa; font-size: 12px; margin-top: 10px; }
+#device-panel .device-memory { margin: 5px 0 0; color: #716987; font-size: 12px; line-height: 1.6; }
+#device-panel .device-refresh { color: #775bc7; border-radius: 8px; padding: 4px 7px; }
+#device-panel .device-refresh:hover { background: #f3efff; }
+#device-panel .device-notice { min-height: 19px; margin: 9px 0; font-size: 12px; color: #71628f; overflow-wrap: anywhere; }
+#device-panel .device-notice.is-error { color: #b04861; }
+#device-panel .device-actions { display: flex; gap: 10px; }
+#device-panel .device-actions button { height: 43px; border-radius: 14px; flex: 1; font-size: 14px; }
+#device-panel .device-cancel { color: #695a88; background: #f3f0fa; }
+#device-panel .device-apply { color: #fff; background: linear-gradient(110deg, #9374f3, #7454db); box-shadow: 0 5px 15px #8368e72b; }
+#device-panel .device-apply:disabled { opacity: .46; box-shadow: none; cursor: default; }
+@media(max-width: 420px) {
+  #device-panel { padding: 20px 19px; }
+  #device-panel #device-intro { margin-bottom: 13px; }
+  #device-panel .device-choices { margin-top: 15px; }
+  #device-panel .device-option { min-height: 52px; padding-block: 8px; }
+}
+@media(prefers-reduced-motion: reduce) { #device-panel * { transition: none !important; } }

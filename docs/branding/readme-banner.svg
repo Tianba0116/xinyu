@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">心屿 XINYU</title>
+  <desc id="desc">紫色渐变的心形对话标识和宁静的湖岸。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0edff"/><stop offset=".57" stop-color="#f7f0ff"/><stop offset="1" stop-color="#fff0e8"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b7a0ff"/><stop offset="1" stop-color="#6c4add"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d5cafa"/><stop offset="1" stop-color="#eee1fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#sky)"/>
+  <circle cx="1042" cy="63" r="80" fill="#fff" opacity=".26"/>
+  <circle cx="917" cy="112" r="24" fill="#fff" opacity=".24"/>
+  <path d="M0 223Q86 176 170 222T350 218T548 220T735 211T920 219T1200 203V300H0Z" fill="#d3c7f3" opacity=".55"/>
+  <path d="M0 249Q92 214 200 244T410 239T616 245T818 234T1010 244T1200 232V300H0Z" fill="url(#lake)"/>
+  <g transform="translate(68 58) scale(.63)">
+    <path d="M126 27c55 0 98 37 98 85 0 47-43 84-98 84-15 0-29-3-42-8L43 211c-6 3-13-2-11-8l8-34c-9-15-13-34-13-53C27 65 69 27 126 27Z" fill="url(#mark)"/>
+    <path d="M127 166 80 122c-25-24 10-60 35-37l12 11 12-11c25-23 60 13 35 37Z" fill="#fff"/>
+    <path d="M190 24c2 15 9 22 24 25-15 3-22 10-24 25-3-15-10-22-25-25 15-3 22-10 25-25Z" fill="#ffc978"/>
+  </g>
+  <text x="236" y="129" fill="#353057" font-family="'Segoe UI',Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="8">XINYU</text>
+  <text x="238" y="164" fill="#746f9c" font-family="'Segoe UI',Arial,sans-serif" font-size="16" letter-spacing="2.2">MULTIMODAL EMOTION INTERACTION</text>
+  <g fill="#fff" opacity=".8"><circle cx="748" cy="58" r="2.2"/><circle cx="817" cy="88" r="1.8"/><circle cx="1046" cy="150" r="2"/><circle cx="1114" cy="98" r="2.2"/></g>
+  <path d="M916 163q5 9 10 0m6 0q5 9 10 0" fill="none" stroke="#ac9ce0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1052 258h66M979 268h40M813 272h76" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+</svg>

@@ -1,0 +1,11 @@
+.qa/
+.codex-pptx-build/
+__pycache__/
+*.pyc
+.venv/
+model_adapter.py
+feature_extractor.py
+.venv-cdcp/
+.venv-cuda/
+.venv-audio-research/
+model/

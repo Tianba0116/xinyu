@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">心屿</title>
+  <desc id="desc">紫色的对话气泡与白色爱心，旁边有一颗暖色星光。</desc>
+  <defs>
+    <linearGradient id="bubble" x1="38" y1="31" x2="208" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bda8ff"/>
+      <stop offset="0.5" stop-color="#9472f4"/>
+      <stop offset="1" stop-color="#6849d9"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="84" y1="72" x2="166" y2="166" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#f4eaff"/>
+    </linearGradient>
+    <linearGradient id="star" x1="191" y1="14" x2="229" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe4a2"/>
+      <stop offset="1" stop-color="#ffb85e"/>
+    </linearGradient>
+  </defs>
+  <path d="M126 27c55 0 98 37 98 85 0 47-43 84-98 84-15 0-29-3-42-8L43 211c-6 3-13-2-11-8l8-34c-9-15-13-34-13-53C27 65 69 27 126 27Z" fill="url(#bubble)"/>
+  <path d="M127 166 80 122c-25-24 10-60 35-37l12 11 12-11c25-23 60 13 35 37Z" fill="url(#heart)"/>
+  <path d="M190 24c2 15 9 22 24 25-15 3-22 10-24 25-3-15-10-22-25-25 15-3 22-10 25-25Z" fill="url(#star)"/>
+  <circle cx="210" cy="86" r="4" fill="#ffe3a2"/>
+</svg>

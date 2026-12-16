@@ -1,0 +1,20 @@
+diff --git a/model.py b/model.py
+index 7c29e04..a0263b9 100644
+--- a/model.py
++++ b/model.py
+@@ -393,13 +393,8 @@ class CDCP(nn.Module):
+ 
+     def forward(self, textf, visuf, acouf, u_mask, qmask, dia_len):
+         spk_idx = torch.argmax(qmask, -1)
+-        origin_spk_idx = spk_idx
+-        if self.n_speakers == 2:
+-            for i, x in enumerate(dia_len):
+-                spk_idx[i, x:] = (2*torch.ones(origin_spk_idx[i].size(0)-x)).int().cuda()
+-        if self.n_speakers == 9:
+-            for i, x in enumerate(dia_len):
+-                spk_idx[i, x:] = (9*torch.ones(origin_spk_idx[i].size(0)-x)).int().cuda()
++        for i, length in enumerate(dia_len):
++            spk_idx[i, length:] = self.speaker_embeddings.padding_idx
+         spk_embeddings = self.speaker_embeddings(spk_idx)
+ 
+         textf = self.textf_input(textf.permute(1, 2, 0)).transpose(1, 2)

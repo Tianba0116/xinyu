@@ -1,0 +1,51 @@
+#recorder {
+  width: min(450px, calc(100vw - 28px));
+  max-height: calc(100dvh - 28px);
+  margin: auto;
+  background: #fff;
+  border: none;
+  color: var(--body);
+  border-radius: 26px;
+  padding: 20px 23px 24px;
+  box-shadow: 0 16px 56px #35256638;
+}
+#recorder::backdrop { background: #30254a42; backdrop-filter: blur(5px) }
+#recorder .rec-head, #recorder .rec-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px }
+#recorder .rec-stage {
+  margin: 16px 0;
+  border-radius: 19px;
+  background: linear-gradient(135deg,#f0edff,#f3f6ff 55%,#fff1eb);
+  min-height: min(200px, 36vh);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 14px;
+  padding: 12px;
+}
+#recorder .rec-symbol {
+  width: 74px;
+  height: 74px;
+  color: #7655ce;
+  background: #fffd;
+  border-radius: 50%;
+  padding: 16px;
+  box-shadow: 0 0 0 9px #dbcfff70, 0 0 0 20px #d6c6ff33;
+  margin: 18px 0;
+  stroke-width: 2.6;
+}
+#recorder .rec-stage:has(video:not([hidden])) .rec-symbol { display: none }
+#recorder video { width: 100%; max-height: 38dvh; border-radius: 13px; background: #2a2343 }
+#recorder audio { width: 100%; min-width: 0 }
+#recorder .rec-time { color: #786e95; font-variant-numeric: tabular-nums; font-size: 14px }
+#recorder .rec-time span { color: var(--ink); font-weight: 600 }
+#recorder p { min-height: 46px; font-size: 14px; line-height: 1.65; margin: 0 2px 14px }
+#recorder .rec-actions button { height: 44px; border-radius: 14px }
+#recorder .rec-other { background: #f3f0ff; color: var(--purple); flex: 1 }
+#recorder .primary { flex: 2 }
+#recorder[data-state=recording] .rec-time::before { content: ""; display: inline-block; width: 8px; height: 8px; background: #df4763; border-radius: 50%; margin-right: 6px }
+#recorder[data-state=recording] .primary { background: #c43f63 }
+@media (prefers-reduced-motion: no-preference) {
+  #recorder[data-state=recording] .rec-symbol { animation: rec-breathe 1.6s ease-in-out infinite alternate }
+  @keyframes rec-breathe { to { transform: scale(1.08); box-shadow: 0 0 0 12px #dbcfff60, 0 0 0 25px #d6c6ff30 } }
+}
